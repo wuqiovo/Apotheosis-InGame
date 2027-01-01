@@ -102,7 +102,7 @@ def fetch(cache, name, spec, offline=False):
         return path
     if offline:
         raise FileNotFoundError(f"Offline package missing {name}")
-    print("Downloading / 下载:", name, flush=True)
+    print("Downloading:", name, flush=True)
     with tempfile.TemporaryDirectory(dir=cache) as tmp:
         part = Path(tmp) / "download"
         subprocess.run(

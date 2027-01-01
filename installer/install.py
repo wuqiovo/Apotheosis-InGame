@@ -164,4 +164,7 @@ if __name__ == "__main__":
         or Path(sys.prefix).parent.parent.resolve() != HERE
     ):
         sys.exit("Use the packaged install or uninstall script.")
-    main(sys.argv[1])
+    try:
+        main(sys.argv[1])
+    except (OSError, ValueError, subprocess.CalledProcessError, zipfile.BadZipFile) as error:
+        sys.exit(f"Setup failed / 操作失败: {error}")
