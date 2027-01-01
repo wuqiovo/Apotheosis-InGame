@@ -18,7 +18,7 @@ Play Slay the Spire 1 from Steam and ask [Apotheosis](https://github.com/StS-Apo
 
 4. Launch with mods. Enable **BaseMod**, **CommunicationMod** and **Apotheosis InGame**. Start or continue a standard run. **P** toggles autoplay (initially off), **T** toggles hints, **H** toggles controls. Inference runs locally.
 
-Windows and macOS game integration is experimental. No support for daily, custom or endless games. Multiplayer and mods changing game rules can desynchronize the AI. Disable other AI bridges, move duplicate `selfstsbridge` JARs outside `mods` and avoid other CommunicationMod clients. This mod overrides the subprocess while enabled. If stuck, toggle back to manual play or restart without the mod.
+Daily, custom and endless runs are unsupported. Multiplayer and mods changing game rules can desynchronize the AI. Disable other AI bridges, move duplicate `selfstsbridge` JARs outside `mods` and avoid other CommunicationMod clients. This mod overrides the subprocess while enabled. If stuck, toggle back to manual play or restart without the mod.
 
 ## Maintenance
 
